@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>VIS 4 – Health Story Arc Timeline</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+    <div class="viz4-wrapper">
+        <h1 class="viz4-title">HEALTH STORY ARC TIMELINE</h1>
+        <h2 class="viz4-subtitle">PERSON A vs PERSON B</h2>
+
+        <div class="viz4-controls">
+            <label for="dateSelect">Select Date:</label>
+            <select id="dateSelect"></select>
+        </div>
+
+        <div class="viz4-layout">
+
+            <!-- SVG goes here -->
+            <div id="viz4-svg-container"></div>
+
+            <!-- Insights -->
+            <div class="viz4-insight-card">
+                <h3>Overall Health Narrative</h3>
+                <p id="insight-main">Loading...</p>
+                <ul id="insight-list"></ul>
+
+                <div class="viz4-legend">
+                    <div class="legend-item">
+                        <span class="legend-color legend-a"></span> Person A
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color legend-b"></span> Person B
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="viz4-footer">
+            Each arc represents one daily health dimension for A & B: Hydration, Recovery, Stress, Activity Load.
+        </footer>
+
+    </div>
+
+    <script src="vis4.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top left, #1a1035, #05060a 55%, #020308);
+    color: #f5f5ff;
+}
+
+.viz4-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+/* ===== TITLES ===== */
+.viz4-title {
+    text-align: center;
+    font-size: 2.4rem;
+    letter-spacing: 0.18em;
+    color: #ff5cf4;
+    text-shadow: 0 0 14px rgba(255, 92, 244, 0.9);
+}
+
+.viz4-subtitle {
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 25px;
+    letter-spacing: 0.14em;
+    color: #64eaff;
+}
+
+/* ===== DROPDOWN ===== */
+.viz4-controls {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#dateSelect {
+    padding: 6px 15px;
+    border-radius: 20px;
+    border: 1px solid #394569;
+    background: rgba(10, 12, 22, 0.85);
+    color: #e6ebff;
+    font-size: 0.95rem;
+}
+
+/* ===== LAYOUT GRID ===== */
+.viz4-layout {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 30px;
+    align-items: center;
+}
+
+/* 🎯 FIXED SVG CONTAINER (CRITICAL) */
+#viz4-svg-container {
+    width: 100%;
+    height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🎯 FIXED SVG SIZE */
+.viz4-svg {
+    width: 520px;
+    height: 520px;
+    overflow: visible;
+}
+
+/* ===== INSIGHT CARD ===== */
+.viz4-insight-card {
+    background: radial-gradient(circle at top, #12172b, #060815);
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 0 0 1px rgba(100,126,255,0.18),
+                0 16px 40px rgba(0,0,0,0.75);
+}
+
+.viz4-insight-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+    letter-spacing: 0.06em;
+    color: #a4d6ff;
+}
+
+#insight-main {
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+#insight-list {
+    font-size: 0.9rem;
+    color: #cad3ff;
+    margin-left: 15px;
+}
+
+/* ===== LEGEND ===== */
+.viz4-legend {
+    margin-top: 12px;
+    display: flex;
+    gap: 12px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.legend-color {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    box-shadow: 0 0 14px currentColor;
+}
+
+.legend-a {
+    background: #ff5cf4;
+    color: #ff5cf4;
+}
+
+.legend-b {
+    background: #4be1ff;
+    color: #4be1ff;
+}
+
+/* ===== ARC LABELS ===== */
+.metric-label {
+    fill: #cfd5ff;
+    font-size: 0.75rem;
+    text-shadow: 0 0 6px rgba(255,255,255,0.4);
+}
+
+/* ===== ARC COLORS ===== */
+.arc-a {
+    fill: #ff5cf4;
+    filter: drop-shadow(0 0 8px #ff5cf4);
+}
+
+.arc-b {
+    fill: #4be1ff;
+    filter: drop-shadow(0 0 8px #4be1ff);
+}
